@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Portfólio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">Portfólio</div>
+    <nav>
+      <a href="#sobre">Sobre Mim</a>
+      <a href="#formacao">Formação</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#contato">Contato</a>
+      <button id="btn-tema" type="button">Mudar Tema</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="sobre">
+      <h2>Sobre Mim</h2>
+      <p>Olá! Sou estudante de Análise e Desenvolvimento de Sistemas. Tenho interesse em desenvolvimento de software, interfaces web e programação.</p>
+      
+      <h3>Hobbies</h3>
+      <ul>
+        <li>Estudar tecnologia e programação</li>
+        <li>Jogar basquete</li>
+        <li>Jogar videogame</li>
+        <li>Tocar violão</li>
+      </ul>
+    </section>
+
+    <section id="formacao">
+      <h2>Formação e Cursos</h2>
+      <div class="grid-cards">
+        <div class="card">
+          <h3>Graduação em ADS</h3>
+          <p><strong>Instituição:</strong> UNINTER</p>
+          <p><strong>Status:</strong> Em andamento</p>
+        </div>
+        <div class="card">
+          <h3>Cursos Complementares</h3>
+          <p>HTML5, CSS3, JavaScript e Git/GitHub</p>
+        </div>
+        <div class="card">
+          <h3>Idiomas</h3>
+          <p>Português (Nativo) e Inglês (Intermediário)</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <h2>Portfólio</h2>
+      <div class="grid-cards">
+        <div class="card">
+          <h3>Projeto 1 - Desafio de estágio</h3>
+          <p>Formulário de login react.</p>
+          <a href="https://github.com/Lorenzo-Giacomo/Desafio_EstagioFrontEnd" target="_blank">Ver no GitHub</a>
+        </div>
+        <div class="card">
+          <h3>Projeto 2 - Pomodoro Timer</h3>
+          <p>Timer para gerenciamento de tempo com base na técnica Pomodoro.</p>
+          <a href="https://github.com/Lorenzo-Giacomo/pomodoro-timer" target="_blank">Ver no GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <form id="form-contato">
+        <div class="campo">
+          <label for="nome">Nome:</label>
+          <input type="text" id="nome">
+        </div>
+        <div class="campo">
+          <label for="email">E-mail:</label>
+          <input type="email" id="email">
+        </div>
+        <div class="campo">
+          <label for="mensagem">Mensagem:</label>
+          <textarea id="mensagem" rows="4"></textarea>
+        </div>
+        <p id="mensagem-erro" class="erro"></p>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 - Desenvolvido para a Atividade Prática UNINTER.</p>
+  </footer>
+
+  <div id="modal-sucesso" class="modal">
+    <div class="modal-conteudo">
+      <h3>Mensagem Enviada!</h3>
+      <p>Sua mensagem foi enviada com sucesso.</p>
+      <button id="btn-fechar">Fechar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
